@@ -1,6 +1,6 @@
 # Stack Terminal Above SFTP
 
-English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
+English | [中文](README_CN.md)
 
 Always stack the terminal above SFTP in split view, instead of only when the window is narrow.
 
