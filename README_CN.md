@@ -1,6 +1,6 @@
 # 分屏上下排列
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 分屏时始终上下排列终端和 sftp，而不是只在窗口较窄时才这样。
 
